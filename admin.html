@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin - Holiday Management</title>
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+  <div class="admin-container">
+    <div id="login-view">
+      <h2>Admin Login</h2>
+      <form id="login-form">
+        <label for="username">Username:</label>
+        <input type="text" id="username" name="username" required>
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password" required>
+        <button type="submit">Login</button>
+      </form>
+      <div id="login-error" class="error"></div>
+    </div>
+    <div id="holidays-view" style="display:none;">
+      <h2>Manage Holidays</h2>
+      <form id="holiday-form">
+        <label for="holiday-date">Date:</label>
+        <input type="text" id="holiday-date" name="holiday-date" placeholder="dd-mm-yyyy" required>
+        <label for="holiday-name">Holiday Name:</label>
+        <input type="text" id="holiday-name" name="holiday-name" required>
+        <button type="submit">Add/Update Holiday</button>
+      </form>
+      <h3>Current Holidays</h3>
+      <ul id="holidays-list-admin"></ul>
+    </div>
+  </div>
+  <script src="admin.js"></script>
+</body>
+</html> 
